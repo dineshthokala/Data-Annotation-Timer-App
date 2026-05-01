@@ -1,0 +1,54 @@
+name: interval_timer_app
+description: A powerful interval timer with logging and dashboard.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  wakelock_plus: ^1.1.0
+  intl: ^0.18.1
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  # Custom assets for session end
+  audioplayers: ^5.2.1 
+  # System sounds for intervals
+  flutter_ringtone_player: ^4.0.0+4
+  # For currency conversion API
+  http: ^1.1.0
+  # Supabase backend
+  supabase_flutter: ^2.12.4
+  # State management
+  provider: ^6.1.2
+  # Network monitoring for offline-first sync
+  connectivity_plus: ^6.0.0
+  # Background notifications
+  flutter_local_notifications: ^18.0.0
+  # Timezone support for local notifications
+  timezone: ^0.10.0
+  # Data export sharing
+  share_plus: ^10.0.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+flutter:
+  uses-material-design: true
+  
+  assets:
+    # IMPORTANT: Ensure your files are here
+    - assets/icons/
+    - assets/romanceeeeeeeeeeeeee.mp3
+
+# Add this section for app icons (at root level)
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/icon2.png"
+  adaptive_icon_background: "#121212"
+  adaptive_icon_foreground: "assets/icons/icon2.png"
